@@ -29,7 +29,7 @@ export const siteConfig: {
   city: "Jaipur, India",
   region: "Jaipur, Rajasthan",
   clients: 150,
-  whatsappNumber: "",
+  whatsappNumber: "917737176968",
   email: "",
   instagramUrl: "",
   descriptor: "Creative & Social Media Agency",
